@@ -1,0 +1,7 @@
+interface:
+  display_name: "Free-First Tool Discovery"
+  short_description: "Compare and verify skills, plugins, MCPs, and hooks"
+  default_prompt: "Use $free-first-tool-discovery to compare free options for my task and verify the best-supported recommendation."
+policy:
+  allow_implicit_invocation: true
+
